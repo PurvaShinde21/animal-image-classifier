@@ -2,12 +2,11 @@
 
 Train a CNN to classify images of dogs, cats, and rabbits. Save the model locally, upload to S3, and deploy a serverless inference API via AWS Lambda + API Gateway.
 
-- Python 3.x (use WSL recommended)
+- Python 3.x
 - TensorFlow/Keras
-- AWS S3, Lambda, API Gateway (Free Tier)
-- Repo paths: Windows `D:\MIT\sem7\ml\animal_image_classifier`, WSL `/mnt/d/MIT/sem7/ml/animal_image_classifier`
+- AWS S3, Lambda, API Gateway
 
-## Quickstart (WSL)
+## Quickstart 
 1) Open in WSL:
    wsl.exe -e bash -lc "cd /mnt/d/MIT/sem7/ml/animal_image_classifier && pwd"
 2) Create venv and install deps:
