@@ -1,0 +1,6 @@
+# Lambda packaging dependencies
+# Note: tflite-runtime wheels are platform-specific; build in a compatible environment or use a container image.
+tflite-runtime
+numpy
+pillow
+boto3
