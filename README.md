@@ -8,7 +8,7 @@ Train a CNN to classify images of dogs, cats, and rabbits. Save the model locall
 
 ## Quickstart 
 1) Open in WSL:
-   wsl.exe -e bash -lc "cd /mnt/d/MIT/sem7/ml/animal_image_classifier && pwd"
+   wsl.exe -e bash -lc "cd animal_image_classifier"
 2) Create venv and install deps:
    python3 -m venv .venv && source .venv/bin/activate && python -m pip install --upgrade pip && pip install -r requirements.txt
 3) Kaggle dataset:
